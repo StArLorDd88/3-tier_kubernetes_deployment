@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/static/css/main.676bdfd2.css",
+    "main.js": "/static/js/main.9d90f76b.js",
+    "static/js/453.3635c158.chunk.js": "/static/js/453.3635c158.chunk.js",
+    "static/media/product2media.png": "/static/media/product2media.98979a281801b0a45496.png",
+    "static/media/img1.jpg": "/static/media/img1.fcaa3f121f2d9549871b.jpg",
+    "static/media/cover.jpg": "/static/media/cover.1dd2d7351e076e243cce.jpg",
+    "static/media/Empty.svg": "/static/media/Empty.c8301e2ab508b7ed9a3396b80adca305.svg",
+    "static/media/wavev.png": "/static/media/wavev.c4ca01550dcb68906e28.png",
+    "static/media/checked.png": "/static/media/checked.f83ed6f05811c4d3e32a.png",
+    "static/media/new.svg": "/static/media/new.2157176518f2fc2309612a0947539eff.svg",
+    "static/media/login.svg": "/static/media/login.5ce8bff616f61ccd70441a0081e63c91.svg",
+    "static/media/avatarRegister.svg": "/static/media/avatarRegister.231960efc0b284a7fa4e16919fba8296.svg",
+    "static/media/avatare.svg": "/static/media/avatare.c15e2d53689aac287bd97173dc18548b.svg",
+    "index.html": "/index.html",
+    "main.676bdfd2.css.map": "/static/css/main.676bdfd2.css.map",
+    "main.9d90f76b.js.map": "/static/js/main.9d90f76b.js.map",
+    "453.3635c158.chunk.js.map": "/static/js/453.3635c158.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.676bdfd2.css",
+    "static/js/main.9d90f76b.js"
+  ]
+}
